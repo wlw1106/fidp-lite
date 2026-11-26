@@ -1,0 +1,851 @@
+{
+	"active": true,
+	"lastUpdate": "2026-07-25",
+	"dest": [
+		{
+			"code": "HKG",
+			"en": "Hong Kong",
+			"zh_HK": "香港"
+		},
+		{
+			"code": "KAT",
+			"en": "Kai Tak",
+			"zh_HK": "啟德"
+		},
+		{
+			"code": "MFM",
+			"en": "Macau",
+			"zh_HK": "澳門"
+		},
+		{
+			"code": "SZX",
+			"en": "Shenzhen",
+			"zh_HK": "深圳"
+		},
+		{
+			"code": "HND",
+			"en": "Tokyo/HND",
+			"zh_HK": "東京/羽田"
+		},
+		{
+			"code": "ICN",
+			"en": "Seoul/ICN",
+			"zh_HK": "首爾/仁川"
+		},
+		{
+			"code": "CDG",
+			"en": "Paris/CDG",
+			"zh_HK": "巴黎/戴高樂"
+		},
+		{
+			"code": "FRA",
+			"en": "Frankfurt",
+			"zh_HK": "法蘭克福"
+		},
+		{
+			"code": "DOH",
+			"en": "Doha",
+			"zh_HK": "多哈"
+		},
+		{
+			"code": "MEL",
+			"en": "Melbourne",
+			"zh_HK": "墨爾本"
+		},
+		{
+			"code": "CNS",
+			"en": "Cairns",
+			"zh_HK": "開恩茲"
+		},
+		{
+			"code": "BRU",
+			"en": "Brussels",
+			"zh_HK": "布魯塞爾"
+		},
+		{
+			"code": "JNB",
+			"en": "Johannesburg",
+			"zh_HK": "約翰內斯堡"
+		},
+		{
+			"code": "LAX",
+			"en": "Los Angeles",
+			"zh_HK": "洛杉磯"
+		},
+		{
+			"code": "DXB",
+			"en": "Dubai",
+			"zh_HK": "杜拜"
+		},
+		{
+			"code": "DWC",
+			"en": "Dubai/DWC",
+			"zh_HK": "杜拜"
+		},
+		{
+			"code": "ZRH",
+			"en": "Zurich",
+			"zh_HK": "蘇黎世"
+		},
+		{
+			"code": "URC",
+			"en": "Urumqi",
+			"zh_HK": "烏魯木齊"
+		},
+		{
+			"code": "MXP",
+			"en": "Milan/MXP",
+			"zh_HK": "米蘭"
+		},
+		{
+			"code": "MAN",
+			"en": "Manchester",
+			"zh_HK": "曼徹斯特"
+		},
+		{
+			"code": "SFO",
+			"en": "San Francisco",
+			"zh_HK": "三藩市"
+		},
+		{
+			"code": "YVR",
+			"en": "Vancouver",
+			"zh_HK": "溫哥華"
+		},
+		{
+			"code": "MUC",
+			"en": "Munich",
+			"zh_HK": "慕尼黑"
+		},
+		{
+			"code": "CAN",
+			"en": "Guangzhou",
+			"zh_HK": "廣州"
+		},
+		{
+			"code": "NRT",
+			"en": "Tokyo/NRT",
+			"zh_HK": "東京/成田"
+		},
+		{
+			"code": "MNL",
+			"en": "Manila",
+			"zh_HK": "馬尼拉"
+		},
+		{
+			"code": "SIN",
+			"en": "Singapore",
+			"zh_HK": "新加坡"
+		},
+		{
+			"code": "KIX",
+			"en": "Osaka/Kansai",
+			"zh_HK": "大阪/關西"
+		},
+		{
+			"code": "DPS",
+			"en": "Denpasar",
+			"zh_HK": "登巴薩"
+		},
+		{
+			"code": "PUS",
+			"en": "Busan",
+			"zh_HK": "釜山"
+		},
+		{
+			"code": "CJU",
+			"en": "Jeju",
+			"zh_HK": "濟州"
+		},
+		{
+			"code": "JFK",
+			"en": "New York/JFK",
+			"zh_HK": "紐約/甘迺迪"
+		},
+		{
+			"code": "TPE",
+			"en": "Taipei",
+			"zh_HK": "台北"
+		},
+		{
+			"code": "JJN",
+			"en": "Quanzhou",
+			"zh_HK": "泉州"
+		},
+		{
+			"code": "PEK",
+			"en": "Beijing/PEK",
+			"zh_HK": "北京/首都"
+		},
+		{
+			"code": "CRK",
+			"en": "Clark",
+			"zh_HK": "克拉克"
+		},
+		{
+			"code": "HKT",
+			"en": "Phuket",
+			"zh_HK": "布吉"
+		},
+		{
+			"code": "OKA",
+			"en": "Okinawa",
+			"zh_HK": "沖繩"
+		},
+		{
+			"code": "RMQ",
+			"en": "Taichung",
+			"zh_HK": "台中"
+		},
+		{
+			"code": "HAN",
+			"en": "Hanoi",
+			"zh_HK": "河內"
+		},
+		{
+			"code": "CNX",
+			"en": "Chiang Mai",
+			"zh_HK": "清邁"
+		},
+		{
+			"code": "PVG",
+			"en": "Shanghai/PVG",
+			"zh_HK": "上海/浦東"
+		},
+		{
+			"code": "FUK",
+			"en": "Fukuoka",
+			"zh_HK": "福岡"
+		},
+		{
+			"code": "HGH",
+			"en": "Hangzhou",
+			"zh_HK": "杭州"
+		},
+		{
+			"code": "ZHA",
+			"en": "Zhanjiang",
+			"zh_HK": "湛江"
+		},
+		{
+			"code": "BKK",
+			"en": "Bangkok",
+			"zh_HK": "曼谷"
+		},
+		{
+			"code": "PQC",
+			"en": "Phu Quoc Island",
+			"zh_HK": "富國島"
+		},
+		{
+			"code": "KHH",
+			"en": "Kaohsiung",
+			"zh_HK": "高雄"
+		},
+		{
+			"code": "TFU",
+			"en": "Chengdu Tianfu",
+			"zh_HK": "成都/天府"
+		},
+		{
+			"code": "CTU",
+			"en": "Chengdu",
+			"zh_HK": "成都"
+		},
+		{
+			"code": "LHR",
+			"en": "London/LHR",
+			"zh_HK": "倫敦/希斯路"
+		},
+		{
+			"code": "DAD",
+			"en": "Da Nang",
+			"zh_HK": "峴港"
+		},
+		{
+			"code": "DEL",
+			"en": "Delhi",
+			"zh_HK": "德里"
+		},
+		{
+			"code": "FOC",
+			"en": "Fuzhou",
+			"zh_HK": "福州"
+		},
+		{
+			"code": "KUL",
+			"en": "Kuala Lumpur",
+			"zh_HK": "吉隆坡"
+		},
+		{
+			"code": "PKX",
+			"en": "Beijing/PKX",
+			"zh_HK": "北京/大興"
+		},
+		{
+			"code": "WUH",
+			"en": "Wuhan",
+			"zh_HK": "武漢"
+		},
+		{
+			"code": "HSN",
+			"en": "Zhoushan",
+			"zh_HK": "舟山"
+		},
+		{
+			"code": "WNZ",
+			"en": "Wenzhou",
+			"zh_HK": "溫州"
+		},
+		{
+			"code": "CTS",
+			"en": "Sapporo",
+			"zh_HK": "札幌/新千歲"
+		},
+		{
+			"code": "CEB",
+			"en": "Cebu",
+			"zh_HK": "宿霧"
+		},
+		{
+			"code": "KTI",
+			"en": "Phnom Penh",
+			"zh_HK": "金邊"
+		},
+		{
+			"code": "SGN",
+			"en": "Ho Chi Minh",
+			"zh_HK": "胡志明市"
+		},
+		{
+			"code": "SYD",
+			"en": "Sydney",
+			"zh_HK": "悉尼"
+		},
+		{
+			"code": "SYX",
+			"en": "Sanya",
+			"zh_HK": "三亞"
+		},
+		{
+			"code": "SDJ",
+			"en": "Sendai",
+			"zh_HK": "仙台"
+		},
+		{
+			"code": "NGO",
+			"en": "Nagoya",
+			"zh_HK": "名古屋"
+		},
+		{
+			"code": "CGK",
+			"en": "Jakarta",
+			"zh_HK": "雅加達"
+		},
+		{
+			"code": "CSX",
+			"en": "Changsha",
+			"zh_HK": "長沙"
+		},
+		{
+			"code": "TAK",
+			"en": "Takamatsu",
+			"zh_HK": "高松"
+		},
+		{
+			"code": "XMN",
+			"en": "Xiamen",
+			"zh_HK": "廈門"
+		},
+		{
+			"code": "HIJ",
+			"en": "Hiroshima",
+			"zh_HK": "廣島"
+		},
+		{
+			"code": "SHA",
+			"en": "Shanghai/SHA",
+			"zh_HK": "上海/虹橋"
+		},
+		{
+			"code": "TAO",
+			"en": "Qingdao",
+			"zh_HK": "青島"
+		},
+		{
+			"code": "HAK",
+			"en": "Haikou",
+			"zh_HK": "海口"
+		},
+		{
+			"code": "YYZ",
+			"en": "Toronto",
+			"zh_HK": "多倫多"
+		},
+		{
+			"code": "NKG",
+			"en": "Nanjing",
+			"zh_HK": "南京"
+		},
+		{
+			"code": "XIY",
+			"en": "Xian",
+			"zh_HK": "西安/咸陽"
+		},
+		{
+			"code": "NGB",
+			"en": "Ningbo",
+			"zh_HK": "寧波"
+		},
+		{
+			"code": "PEN",
+			"en": "Penang",
+			"zh_HK": "檳城"
+		},
+		{
+			"code": "KMG",
+			"en": "Kunming",
+			"zh_HK": "昆明"
+		},
+		{
+			"code": "CGO",
+			"en": "Zhengzhou",
+			"zh_HK": "鄭州"
+		},
+		{
+			"code": "BNE",
+			"en": "Brisbane",
+			"zh_HK": "布里斯班"
+		},
+		{
+			"code": "UBN",
+			"en": "Vung Tau",
+			"zh_HK": "頭頓"
+		},
+		{
+			"code": "WUX",
+			"en": "Wuxi",
+			"zh_HK": "無錫"
+		},
+		{
+			"code": "ORD",
+			"en": "Chicago",
+			"zh_HK": "芝加哥"
+		},
+		{
+			"code": "HNL",
+			"en": "Honolulu",
+			"zh_HK": "檀香山"
+		},
+		{
+			"code": "BKI",
+			"en": "Kota Kinabalu",
+			"zh_HK": "亞庇"
+		},
+		{
+			"code": "SJW",
+			"en": "Shijiazhuang",
+			"zh_HK": "石家莊"
+		},
+		{
+			"code": "CKG",
+			"en": "Chongqing",
+			"zh_HK": "重慶"
+		},
+		{
+			"code": "YIW",
+			"en": "Yiwu",
+			"zh_HK": "義烏"
+		},
+		{
+			"code": "TSN",
+			"en": "Tianjin",
+			"zh_HK": "天津"
+		},
+		{
+			"code": "TNA",
+			"en": "Jinan",
+			"zh_HK": "濟南"
+		},
+		{
+			"code": "DMK",
+			"en": "Bangkok/DMK",
+			"zh_HK": "曼谷/廊曼"
+		},
+		{
+			"code": "SUB",
+			"en": "Surabaya",
+			"zh_HK": "泗水"
+		},
+		{
+			"code": "KMQ",
+			"en": "Komatsu",
+			"zh_HK": "小松"
+		},
+		{
+			"code": "ROR",
+			"en": "Koror",
+			"zh_HK": "科羅爾"
+		},
+		{
+			"code": "PER",
+			"en": "Perth",
+			"zh_HK": "珀斯"
+		},
+		{
+			"code": "DAT",
+			"en": "Dalat",
+			"zh_HK": "大叻"
+		},
+		{
+			"code": "XNN",
+			"en": "Xining",
+			"zh_HK": "西寧"
+		},
+		{
+			"code": "NNG",
+			"en": "Nanning",
+			"zh_HK": "南寧"
+		},
+		{
+			"code": "VTE",
+			"en": "Vientiane",
+			"zh_HK": "萬象"
+		},
+		{
+			"code": "YCU",
+			"en": "Yuncheng",
+			"zh_HK": "運城"
+		},
+		{
+			"code": "SZB",
+			"en": "Subang",
+			"zh_HK": "梳邦"
+		},
+		{
+			"code": "DFW",
+			"en": "Dallas FT.Worth",
+			"zh_HK": "達拉斯"
+		},
+		{
+			"code": "RUH",
+			"en": "Riyadh",
+			"zh_HK": "利雅德"
+		},
+		{
+			"code": "USM",
+			"en": "Samui",
+			"zh_HK": "蘇梅"
+		},
+		{
+			"code": "HUN",
+			"en": "Hualien",
+			"zh_HK": "花蓮"
+		},
+		{
+			"code": "BOM",
+			"en": "Mumbai",
+			"zh_HK": "孟買"
+		},
+		{
+			"code": "AKL",
+			"en": "Auckland",
+			"zh_HK": "奧克蘭"
+		},
+		{
+			"code": "KTM",
+			"en": "Kathmandu",
+			"zh_HK": "加德滿都"
+		},
+		{
+			"code": "CXR",
+			"en": "Nha Trang",
+			"zh_HK": "芽莊"
+		},
+		{
+			"code": "AUH",
+			"en": "Abu Dhabi",
+			"zh_HK": "阿布扎比"
+		},
+		{
+			"code": "DAC",
+			"en": "Dhaka",
+			"zh_HK": "達卡"
+		},
+		{
+			"code": "BOS",
+			"en": "Boston",
+			"zh_HK": "波士頓"
+		},
+		{
+			"code": "CMB",
+			"en": "Colombo",
+			"zh_HK": "科倫坡"
+		},
+		{
+			"code": "BLR",
+			"en": "Bengaluru",
+			"zh_HK": "班加羅爾"
+		},
+		{
+			"code": "INC",
+			"en": "Yinchuan",
+			"zh_HK": "銀川"
+		},
+		{
+			"code": "MAA",
+			"en": "Chennai",
+			"zh_HK": "清奈"
+		},
+		{
+			"code": "HYD",
+			"en": "Hyderabad",
+			"zh_HK": "海得拉巴"
+		},
+		{
+			"code": "HEL",
+			"en": "Helsinki",
+			"zh_HK": "赫爾辛基"
+		},
+		{
+			"code": "AMS",
+			"en": "Amsterdam",
+			"zh_HK": "阿姆斯特丹"
+		},
+		{
+			"code": "IST",
+			"en": "Istanbul",
+			"zh_HK": "伊斯坦堡"
+		},
+		{
+			"code": "ADL",
+			"en": "Adelaide",
+			"zh_HK": "阿德萊德"
+		},
+		{
+			"code": "ADD",
+			"en": "Addis Ababa",
+			"zh_HK": "亞的斯亞貝巴"
+		},
+		{
+			"code": "MAD",
+			"en": "Madrid",
+			"zh_HK": "馬德里"
+		},
+		{
+			"code": "ILO",
+			"en": "Iloilo",
+			"zh_HK": "伊洛伊洛"
+		},
+		{
+			"code": "TXN",
+			"en": "Huangshan",
+			"zh_HK": "黃山"
+		},
+		{
+			"code": "XUZ",
+			"en": "Xuzhou",
+			"zh_HK": "徐州"
+		},
+		{
+			"code": "DVO",
+			"en": "Davao",
+			"zh_HK": "達沃"
+		},
+		{
+			"code": "HRB",
+			"en": "Harbin",
+			"zh_HK": "哈爾濱"
+		},
+		{
+			"code": "BWN",
+			"en": "B S Begawan",
+			"zh_HK": "斯里巴加灣"
+		},
+		{
+			"code": "DSN",
+			"en": "Ordos",
+			"zh_HK": "鄂爾多斯"
+		},
+		{
+			"code": "KWL",
+			"en": "Guilin",
+			"zh_HK": "桂林"
+		},
+		{
+			"code": "LXA",
+			"en": "Lhasa",
+			"zh_HK": "拉薩"
+		},
+		{
+			"code": "ENH",
+			"en": "Hefei",
+			"zh_HK": "合肥"
+		},
+		{
+			"code": "NAN",
+			"en": "Nadi",
+			"zh_HK": "納迪"
+		},
+		{
+			"code": "DLC",
+			"en": "Dalian",
+			"zh_HK": "大連"
+		},
+		{
+			"code": "CZX",
+			"en": "Changzhou",
+			"zh_HK": "常州"
+		},
+		{
+			"code": "HFE",
+			"en": "Hefei",
+			"zh_HK": "合肥"
+		},
+		{
+			"code": "SPN",
+			"en": "Saipan",
+			"zh_HK": "塞班"
+		},
+		{
+			"code": "KWE",
+			"en": "Guiyang",
+			"zh_HK": "貴陽"
+		},
+		{
+			"code": "POM",
+			"en": "Port Moresby",
+			"zh_HK": "莫爾斯比港"
+		},
+		{
+			"code": "CHC",
+			"en": "Christchurch",
+			"zh_HK": "基督城"
+		},
+		{
+			"code": "TAE",
+			"en": "Daegu",
+			"zh_HK": "大邱"
+		},
+		{
+			"code": "SVO",
+			"en": "Moscow",
+			"zh_HK": "莫斯科"
+		},
+		{
+			"code": "HLD",
+			"en": "Hailar",
+			"zh_HK": "海拉爾"
+		},
+		{
+			"code": "TYN",
+			"en": "Taiyuan",
+			"zh_HK": "太原"
+		},
+		{
+			"code": "LHW",
+			"en": "Lanzhou",
+			"zh_HK": "蘭州"
+		},
+		{
+			"code": "LJG",
+			"en": "Lijiang",
+			"zh_HK": "麗江"
+		},
+		{
+			"code": "CGQ",
+			"en": "Changchun",
+			"zh_HK": "長春"
+		},
+		{
+			"code": "YIH",
+			"en": "Yichang",
+			"zh_HK": "宜昌"
+		},
+		{
+			"code": "DYG",
+			"en": "Zhangjiajie",
+			"zh_HK": "張家界"
+		},
+		{
+			"code": "SHE",
+			"en": "Shenyang",
+			"zh_HK": "瀋陽"
+		},
+		{
+			"code": "PBH",
+			"en": "Paro",
+			"zh_HK": "帕羅"
+		},
+		{
+			"code": "CCU",
+			"en": "Kolkata",
+			"zh_HK": "加爾各答"
+		},
+		{
+			"code": "TWU",
+			"en": "Tawau",
+			"zh_HK": "斗湖"
+		}, 
+		{
+			"code": "MLE",
+			"en": "Male",
+			"zh_HK": "馬累"
+		}, 
+		{
+			"code": "YNT",
+			"en": "Yantai",
+			"zh_HK": "煙台"
+		}, 
+		{
+			"code": "HET",
+			"en": "Hohhot",
+			"zh_HK": "呼和浩特"
+		}, 
+		{
+			"code": "LYI",
+			"en": "Linyi",
+			"zh_HK": "臨沂"
+		},
+		{
+			"code": "ISG",
+			"en": "Ishigaki",
+			"zh_HK": "石垣"
+		},
+		{
+			"code": "SEA",
+			"en": "Seattle",
+			"zh_HK": "西雅圖"
+		},
+		{
+			"code": "FCO",
+			"en": "Rome",
+			"zh_HK": "羅馬"
+		},
+		{
+			"code": "KOJ",
+			"en": "Kagoshima",
+			"zh_HK": "鹿兒島"
+		},
+		{
+			"code": "BCN",
+			"en": "Barcelona",
+			"zh_HK": "巴塞羅那"
+		},
+		{
+			"code": "PKZ",
+			"en": "Pakse",
+			"zh_HK": "巴色"
+		},
+		{
+			"code": "DNH",
+			"en": "Dunhuang",
+			"zh_HK": "敦煌"
+		},
+		{
+			"code": "NQZ",
+			"en": "Nur/Sultan",
+			"zh_HK": "努爾/蘇丹"
+		}
+	]
+}
