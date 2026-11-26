@@ -1,0 +1,21 @@
+{
+  "active": true,
+  "version": "3.0.3",
+  "firmware": {
+    "url": "http://192.168.128.59:8000/firmware_3.0.3.bin",
+    "size": 1398832,
+    "md5": "cdd7b3884b421c0216e58de29778c3ed"
+  },
+  "files": [
+    {
+      "path": "/NotoSansTC30.vlw",
+      "url": "http://192.168.128.59:8000/NotoSansTC30.vlw",
+      "size": 188895
+    },
+    {
+      "path": "/dest.json",
+      "url": "http://192.168.128.59:8000/dest.json",
+      "size": 12038
+    }
+  ]
+}
