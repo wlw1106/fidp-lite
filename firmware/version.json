@@ -1,26 +1,12 @@
 {
-  "active": true,
-  "version": "3.0.3",
-  "firmware": {
-    "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/firmware_3.0.3.bin",
-    "size": 1398832,
-    "md5": "cdd7b3884b421c0216e58de29778c3ed"
-  },
-  "files": [
-    {
-      "path": "/NotoSansTC15.vlw",
-      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/NotoSansTC15.vlw",
-      "size": 57842
-    },
-    {
-      "path": "/NotoSansTC30.vlw",
-      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/NotoSansTC30.vlw",
-      "size": 188895
-    },
-    {
-      "path": "/dest.json",
-      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/dest.json",
-      "size": 12038
-    }
-  ]
+    "active":  true,
+    "version":  "3.0.5",
+    "firmware":  {
+                     "url":  "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/ESP32_FIDP_v3_3.0.5.bin",
+                     "size":  1400752,
+                     "md5":  "5131ac1bc8dfe7147f347dadf3b8de5d"
+                 },
+    "files":  [
+
+              ]
 }
