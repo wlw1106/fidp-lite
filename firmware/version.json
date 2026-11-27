@@ -4,17 +4,17 @@
   "files": [
     {
       "path": "/NotoSansTC30.vlw",
-      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/data/NotoSansTC30.vlw",
+      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/NotoSansTC30.vlw",
       "size": 188895
     },
     {
       "path": "/NotoSansTC15.vlw",
-      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/data/NotoSansTC15.vlw",
+      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/NotoSansTC15.vlw",
       "size": 57842
     },
     {
       "path": "/dest.json",
-      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/data/dest.json",
+      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/dest.json",
       "size": 12038
     }
   ]
