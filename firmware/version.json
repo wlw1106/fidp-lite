@@ -1,0 +1,21 @@
+{
+  "active": true,
+  "version": "files-2026-11-27a",
+  "files": [
+    {
+      "path": "/NotoSansTC30.vlw",
+      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/data/NotoSansTC30.vlw",
+      "size": 188895
+    },
+    {
+      "path": "/NotoSansTC15.vlw",
+      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/data/NotoSansTC15.vlw",
+      "size": 57842
+    },
+    {
+      "path": "/dest.json",
+      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/data/dest.json",
+      "size": 12038
+    }
+  ]
+}
