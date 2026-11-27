@@ -3,8 +3,8 @@
     "version":  "3.0.5",
     "firmware":  {
                      "url":  "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/ESP32_FIDP_v3_3.0.5.bin",
-                     "size":  1400480,
-                     "md5":  "3700e38ef4463c47575165fc38348fd0"
+                     "size":  1400576,
+                     "md5":  "0a69d588a4382acb30db9268b71bf343"
                  },
     "files":  [
 
