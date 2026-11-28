@@ -6,7 +6,7 @@
 let flightNumber = args.widgetParameter || ''
 
 // 2. 從網路 API 抓取航班資料（請替換為你實際的 API 網址）
-let url = 'https://esp-32--ICTWLW.replit.app/flight.php?flight='+flightNumber
+let url = '<opendata api proxy>'+flightNumber
 let widgetData = null
 
 if (flightNumber.toUpperCase() != 'OFF'){
