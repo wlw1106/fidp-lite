@@ -3,6 +3,16 @@
   "version": "files-2026-11-27a",
   "files": [
     {
+      "path": "/Helvetica12.vlw",
+      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/Helvetica12.vlw",
+      "size": 4969
+    },
+    {
+      "path": "/Helvetica30.vlw",
+      "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/Helvetica30.vlw",
+      "size": 21042
+    },
+    {
       "path": "/NotoSansTC30.vlw",
       "url": "https://raw.githubusercontent.com/wlw1106/fidp-lite/refs/heads/main/firmware/NotoSansTC30.vlw",
       "size": 188895
